@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My Website</title>
+  <style>
+    :root { --bg:#f7f5f2; --text:#1d1d1f; --muted:#6e6e73; --accent:#2f6fed; --card:#ffffff; }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg:#141416; --text:#f2f2f2; --muted:#a1a1a6; --accent:#6c9bff; --card:#1e1e22; }
+    }
+    * { box-sizing: border-box; }
+    body { margin:0; font-family:-apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+           background:var(--bg); color:var(--text); line-height:1.6; }
+    main { max-width:720px; margin:0 auto; padding:64px 16px; }
+    h1 { font-size:2.5rem; margin:0 0 8px; }
+    .lead { color:var(--muted); font-size:1.2rem; margin:0 0 40px; }
+    .card { background:var(--card); border-radius:14px; padding:24px; margin-bottom:16px;
+            box-shadow:0 1px 3px rgba(0,0,0,.08); }
+    .card h2 { margin:0 0 8px; font-size:1.2rem; }
+    a { color:var(--accent); }
+    footer { color:var(--muted); font-size:.9rem; margin-top:48px; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Hello, I'm Amandine</h1>
+    <p class="lead">Welcome to my website, built and published entirely from the terminal.</p>
+
+    <div class="card">
+      <h2>About me</h2>
+      <p>Write a few lines about yourself here.</p>
+    </div>
+
+    <div class="card">
+      <h2>Projects</h2>
+      <p>List things you're working on or proud of.</p>
+    </div>
+
+    <div class="card">
+      <h2>Contact</h2>
+      <p>Find me on <a href="https://github.com/amandinejolletdarteil">GitHub</a>.</p>
+    </div>
+
+    <footer>Hosted on GitHub Pages.</footer>
+  </main>
+</body>
+</html>
