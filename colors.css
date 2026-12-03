@@ -1,27 +1,19 @@
-/* Colour palette: white background, terracotta, ecru & gold accents. Change the codes below to adjust. */
-:root { --bg:#FFFFFF; --text:#2A211C; --muted:#6B5F55; --line:#2A211C; --soft:#E8E1D6;
-        --terra:#A64B2A; --gold:#B08D57; --ecru:#F4EEE3; }
-@media (prefers-color-scheme: dark) {
-  :root { --bg:#161210; --text:#F1EADF; --muted:#B3A797; --line:#F1EADF; --soft:#3A322B;
-          --terra:#E0805C; --gold:#C9A86A; --ecru:#211B17; }
+/* Colour palette: stone, forest green & a touch of terracotta. Change the codes below to adjust. */
+:root {
+  --bg:#F5F3EE;      /* off-white stone: page background */
+  --stone:#E9E5DC;   /* warmer stone: alternate sections */
+  --text:#2C362E;    /* deep forest green: main text */
+  --muted:#5F665C;   /* grey-green: secondary text */
+  --line:#CFC9BC;    /* hairlines */
+  --forest:#2F3D33;  /* forest green: contact section */
+  --sage:#8E9A88;    /* sage: landscape layers */
+  --mist:#C9CFC2;    /* mist: landscape layers */
+  --terra:#A64B2A;   /* terracotta: small accents */
+  --on-forest:#F1EEE6;
 }
-
-/* Terracotta: section titles, labels, quote, first letter, button */
-.sec-head h2 { color:var(--terra); }
-.sec-head { border-top-color:var(--terra); }
-.kicker, .hero .kicker, .org, .job .org, .cols .org { color:var(--terra); }
-.pull { color:var(--terra); }
-.about-text p:first-child::first-letter { color:var(--terra); }
-nav a:hover, .masthead a:hover { color:var(--terra); }
-.btn { background:var(--terra); border-color:var(--terra); color:#FFFFFF; }
-.btn:hover { background:transparent; color:var(--terra); }
-
-/* Ecru: soft background bands on some sections */
-#about, #education, #contact { background:var(--ecru); border-bottom-color:var(--ecru); }
-
-/* Gold: fine decorative lines */
-header { border-bottom:1px solid var(--gold); }
-.hero { border-bottom:1px solid var(--gold); }
-.hero h1::after { content:""; display:block; width:64px; height:1px; background:var(--gold); margin:32px auto 0; }
-.job { border-top-color:var(--soft); }
-.when { border-left:2px solid var(--gold); padding-left:12px; }
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg:#171C18; --stone:#1E2520; --text:#E9E6DD; --muted:#A9AFA3; --line:#343D36;
+    --forest:#0F1411; --sage:#4B5A4D; --mist:#2C362F; --terra:#DB8460; --on-forest:#E9E6DD;
+  }
+}
