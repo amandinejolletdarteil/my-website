@@ -21,8 +21,14 @@
     .wide { max-width:1040px; margin:0 auto; padding:0 24px; }
 
     /* Top bar */
-    .topbar { position:absolute; top:0; left:0; right:0; z-index:2; }
-    .topbar .wide { display:flex; justify-content:space-between; align-items:center; padding-top:28px; padding-bottom:28px; gap:16px; }
+    html { scroll-padding-top:80px; }
+    .topbar { position:fixed; top:0; left:0; right:0; z-index:10;
+              background:var(--bg);
+              -webkit-backdrop-filter:blur(8px); backdrop-filter:blur(8px); border-bottom:1px solid var(--line); }
+    @supports (background:color-mix(in srgb, red 50%, transparent)) {
+      .topbar { background:color-mix(in srgb, var(--bg) 94%, transparent); }
+    }
+    .topbar .wide { display:flex; justify-content:space-between; align-items:center; padding-top:20px; padding-bottom:20px; gap:16px; }
     .topbar a { text-decoration:none; }
     .topbar nav { display:flex; gap:32px; flex-wrap:wrap; }
     .topbar nav a:hover, .brand:hover { color:var(--terra); }
